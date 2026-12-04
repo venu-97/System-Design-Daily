@@ -263,5 +263,10 @@
   "day": 53,
   "date": "2026-12-03",
   "topic": "Storage engine internals: B-trees vs LSM trees"
+ },
+ {
+  "day": 54,
+  "date": "2026-12-04",
+  "topic": "Design: notification system"
  }
 ]
