@@ -268,5 +268,10 @@
   "day": 54,
   "date": "2026-12-04",
   "topic": "Design: notification system"
+ },
+ {
+  "day": 55,
+  "date": "2026-12-05",
+  "topic": "Design: news feed"
  }
 ]
