@@ -278,5 +278,10 @@
   "day": 56,
   "date": "2026-12-06",
   "topic": "Design: chat system"
+ },
+ {
+  "day": 57,
+  "date": "2026-12-07",
+  "topic": "Design: typeahead / autocomplete"
  }
 ]
