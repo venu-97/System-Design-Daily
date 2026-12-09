@@ -288,5 +288,10 @@
   "day": 58,
   "date": "2026-12-08",
   "topic": "Design: web crawler"
+ },
+ {
+  "day": 59,
+  "date": "2026-12-09",
+  "topic": "Deployment strategies"
  }
 ]
