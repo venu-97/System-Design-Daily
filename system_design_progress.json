@@ -298,5 +298,10 @@
   "day": 60,
   "date": "2026-12-10",
   "topic": "Design: ticket booking system (like BookMyShow)"
+ },
+ {
+  "day": 61,
+  "date": "2026-12-11",
+  "topic": "Consensus with Raft"
  }
 ]
