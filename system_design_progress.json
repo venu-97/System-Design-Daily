@@ -303,5 +303,10 @@
   "day": 61,
   "date": "2026-12-11",
   "topic": "Consensus with Raft"
+ },
+ {
+  "day": 62,
+  "date": "2026-12-12",
+  "topic": "Coordination services: ZooKeeper and etcd"
  }
 ]
