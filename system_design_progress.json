@@ -308,5 +308,10 @@
   "day": 62,
   "date": "2026-12-12",
   "topic": "Coordination services: ZooKeeper and etcd"
+ },
+ {
+  "day": 63,
+  "date": "2026-12-13",
+  "topic": "Distributed transactions: two-phase commit"
  }
 ]
