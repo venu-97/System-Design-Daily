@@ -313,5 +313,10 @@
   "day": 63,
   "date": "2026-12-13",
   "topic": "Distributed transactions: two-phase commit"
+ },
+ {
+  "day": 64,
+  "date": "2026-12-14",
+  "topic": "Sagas and the transactional outbox"
  }
 ]
