@@ -318,5 +318,10 @@
   "day": 64,
   "date": "2026-12-14",
   "topic": "Sagas and the transactional outbox"
+ },
+ {
+  "day": 65,
+  "date": "2026-12-16",
+  "topic": "Distributed locks and fencing tokens"
  }
 ]
