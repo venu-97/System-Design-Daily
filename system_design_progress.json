@@ -323,5 +323,10 @@
   "day": 65,
   "date": "2026-12-16",
   "topic": "Distributed locks and fencing tokens"
+ },
+ {
+  "day": 66,
+  "date": "2026-12-16",
+  "topic": "Time and ordering in distributed systems"
  }
 ]
