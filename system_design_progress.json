@@ -328,5 +328,10 @@
   "day": 66,
   "date": "2026-12-16",
   "topic": "Time and ordering in distributed systems"
+ },
+ {
+  "day": 67,
+  "date": "2026-12-17",
+  "topic": "Dynamo-style leaderless replication"
  }
 ]
