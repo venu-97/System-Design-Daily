@@ -333,5 +333,10 @@
   "day": 67,
   "date": "2026-12-17",
   "topic": "Dynamo-style leaderless replication"
+ },
+ {
+  "day": 68,
+  "date": "2026-12-18",
+  "topic": "CRDTs and collaborative editing"
  }
 ]
