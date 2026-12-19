@@ -338,5 +338,10 @@
   "day": 68,
   "date": "2026-12-18",
   "topic": "CRDTs and collaborative editing"
+ },
+ {
+  "day": 69,
+  "date": "2026-12-19",
+  "topic": "Multi-region active-active architecture"
  }
 ]
