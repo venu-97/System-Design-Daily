@@ -343,5 +343,10 @@
   "day": 69,
   "date": "2026-12-19",
   "topic": "Multi-region active-active architecture"
+ },
+ {
+  "day": 70,
+  "date": "2026-12-20",
+  "topic": "Globally consistent databases: Spanner and CockroachDB"
  }
 ]
