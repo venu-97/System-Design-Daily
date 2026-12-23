@@ -358,5 +358,10 @@
   "day": 72,
   "date": "2026-12-22",
   "topic": "Backpressure, load shedding and admission control"
+ },
+ {
+  "day": 73,
+  "date": "2026-12-23",
+  "topic": "Cascading failures and metastable failures"
  }
 ]
