@@ -368,5 +368,10 @@
   "day": 74,
   "date": "2026-12-24",
   "topic": "Chaos engineering"
+ },
+ {
+  "day": 75,
+  "date": "2026-12-25",
+  "topic": "Observability at scale and SLO engineering"
  }
 ]
