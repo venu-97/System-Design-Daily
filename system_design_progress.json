@@ -373,5 +373,10 @@
   "day": 75,
   "date": "2026-12-25",
   "topic": "Observability at scale and SLO engineering"
+ },
+ {
+  "day": 76,
+  "date": "2026-12-26",
+  "topic": "Zero-downtime migrations"
  }
 ]
