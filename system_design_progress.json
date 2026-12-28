@@ -383,5 +383,10 @@
   "day": 77,
   "date": "2026-12-27",
   "topic": "Capacity planning and cost optimization"
+ },
+ {
+  "day": 78,
+  "date": "2026-12-28",
+  "topic": "Security in system design"
  }
 ]
