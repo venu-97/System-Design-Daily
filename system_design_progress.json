@@ -393,5 +393,10 @@
   "day": 79,
   "date": "2026-12-29",
   "topic": "Multi-tenancy"
+ },
+ {
+  "day": 80,
+  "date": "2026-12-30",
+  "topic": "Design: payment system"
  }
 ]
