@@ -398,5 +398,10 @@
   "day": 80,
   "date": "2026-12-30",
   "topic": "Design: payment system"
+ },
+ {
+  "day": 81,
+  "date": "2026-12-31",
+  "topic": "Design: ride hailing (like Uber/Ola)"
  }
 ]
