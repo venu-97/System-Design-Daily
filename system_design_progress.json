@@ -403,5 +403,10 @@
   "day": 81,
   "date": "2026-12-31",
   "topic": "Design: ride hailing (like Uber/Ola)"
+ },
+ {
+  "day": 82,
+  "date": "2027-01-01",
+  "topic": "Design: video streaming platform"
  }
 ]
