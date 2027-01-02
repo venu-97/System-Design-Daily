@@ -408,5 +408,10 @@
   "day": 82,
   "date": "2027-01-01",
   "topic": "Design: video streaming platform"
+ },
+ {
+  "day": 83,
+  "date": "2027-01-02",
+  "topic": "Design: distributed key-value store"
  }
 ]
